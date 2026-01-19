@@ -1,0 +1,307 @@
+{
+  "navigationItems": [
+    {
+      "id": 1,
+      "label": "About",
+      "href": "/",
+      "hasDropdown": true,
+      "dropdownItems": [
+        {
+          "id": 1,
+          "label": "Company Profile",
+          "href": "/",
+          "hasSubMenu": true,
+          "subMenuItems": [
+            {
+              "id": 1,
+              "label": "Profile",
+              "href": "profile"
+            },
+            {
+              "id": 2,
+              "label": "Blog",
+              "href": "blog"
+            },
+            {
+              "id": 3,
+              "label": "CSR",
+              "href": "/"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Why Us",
+          "href": "/",
+          "hasSubMenu": true,
+          "subMenuItems": [
+            {
+              "id": 1,
+              "label": "Free trial",
+              "href": "/"
+            },
+            {
+              "id": 2,
+              "label": "How We Work",
+              "href": "/"
+            },
+            {
+              "id": 3,
+              "label": "Work with Top 1%",
+              "href": "/"
+            },
+            {
+              "id": 4,
+              "label": "Office & Infra",
+              "href": "/"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "label": "How We Collaborate",
+          "href": "/",
+          "hasSubMenu": true,
+          "subMenuItems": [
+            {
+              "id": 1,
+              "label": "Staff Augmentation",
+              "href": "/"
+            },
+            {
+              "id": 2,
+              "label": "Fixed Cost",
+              "href": "/"
+            },
+            {
+              "id": 3,
+              "label": "Agile Pods",
+              "href": "/"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Events",
+          "href": "/"
+        },
+        {
+          "id": 5,
+          "label": "Careers",
+          "href": "/"
+        },
+        {
+          "id": 6,
+          "label": "Our Office",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Services",
+      "href": "/",
+      "hasDropdown": true,
+      "dropdownItems": [
+        {
+          "id": 1,
+          "label": "AI/ML/GenAI",
+          "href": "/"
+        },
+        {
+          "id": 2,
+          "label": "Data Engineering & Analytics",
+          "href": "/"
+        },
+        {
+          "id": 3,
+          "label": "Cloud Engineering",
+          "href": "/"
+        },
+        {
+          "id": 4,
+          "label": "Platforms",
+          "href": "/",
+          "hasSubMenu": true,
+          "subMenuItems": [
+            {
+              "id": 1,
+              "label": "Salesforce",
+              "href": "/"
+            },
+            {
+              "id": 2,
+              "label": "Adobe Commerce",
+              "href": "/"
+            },
+            {
+              "id": 3,
+              "label": "Power BI",
+              "href": "/"
+            },
+            {
+              "id": 4,
+              "label": "ServiceNow",
+              "href": "/"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Digital Engineering",
+          "href": "/",
+          "hasSubMenu": true,
+          "subMenuItems": [
+            {
+              "id": 1,
+              "label": "Custom Software Development",
+              "href": "/"
+            },
+            {
+              "id": 2,
+              "label": "Web Development",
+              "href": "/"
+            },
+            {
+              "id": 3,
+              "label": "Mobile App Development",
+              "href": "/"
+            },
+            {
+              "id": 4,
+              "label": "Testing & QA",
+              "href": "/"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "label": "E-Commerce",
+          "href": "/"
+        },
+        {
+          "id": 7,
+          "label": "UI/UX",
+          "href": "/"
+        },
+        {
+          "id": 8,
+          "label": "Staff Augmentation",
+          "href": "/"
+        },
+        {
+          "id": 9,
+          "label": "Emerging Tech",
+          "href": "/",
+          "hasSubMenu": true,
+          "subMenuItems": [
+            {
+              "id": 1,
+              "label": "S1000D & DITA",
+              "href": "/"
+            },
+            {
+              "id": 2,
+              "label": "AR/VR",
+              "href": "/"
+            },
+            {
+              "id": 3,
+              "label": "Blockchain",
+              "href": "/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Technology",
+      "href": "/"
+    },
+    {
+      "id": 4,
+      "label": "Industries",
+      "href": "/",
+      "hasDropdown": true,
+      "dropdownItems": [
+        {
+          "id": 1,
+          "label": "Healthcare",
+          "href": "/"
+        },
+        {
+          "id": 2,
+          "label": "Manufacturing",
+          "href": "/"
+        },
+        {
+          "id": 3,
+          "label": "Banking & Financial",
+          "href": "/"
+        },
+        {
+          "id": 4,
+          "label": "Logistics",
+          "href": "/"
+        },
+        {
+          "id": 5,
+          "label": "Real Estate",
+          "href": "/"
+        },
+        {
+          "id": 6,
+          "label": "Retail",
+          "href": "/"
+        },
+        {
+          "id": 7,
+          "label": "Automotive",
+          "href": "/"
+        },
+        {
+          "id": 8,
+          "label": "Travel",
+          "href": "/"
+        },
+        {
+          "id": 9,
+          "label": "Entertainment",
+          "href": "/"
+        },
+        {
+          "id": 10,
+          "label": "Education",
+          "href": "/"
+        },
+        {
+          "id": 11,
+          "label": "Energy",
+          "href": "/"
+        },
+        {
+          "id": 12,
+          "label": "Agriculture",
+          "href": "/"
+        },
+        {
+          "id": 13,
+          "label": "Sports",
+          "href": "/"
+        }
+      ]
+    },
+    
+    {
+      "id":5,
+      "label":"Case Studies",
+      "href":"/"
+    },
+    {
+      "id":6,
+      "label":"Contact",
+      "href":"/"
+    }
+  ]
+}
